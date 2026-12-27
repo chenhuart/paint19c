@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paint19c.chenhua.net/sitemap.xml
